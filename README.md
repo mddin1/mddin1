@@ -1,66 +1,38 @@
+<!-- BANNIÈRE ANIMÉE -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=00F7FF&center=true&vCenter=true&width=780&lines=Hi+%F0%9F%91%8B%2C+I'm+Imad+Eddine+Benslim;Cybersecurity+%26+Network+Engineering+Student;Linux+Hardening+%7C+DevSecOps+%7C+Security+Automation" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:003b46,100:00f7ff&height=210&section=header&text=Imad%20Eddine%20Benslim&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Cybersecurity%20Engineering%20%7C%20DevSecOps%20%7C%20Linux%20Hardening&descAlignY=60&descSize=16" alt="Banner" />
 </div>
 
+<!-- TERMINAL DYNAMIQUE -->
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&duration=2800&pause=1000&color=00FF9C&center=true&vCenter=true&width=820&height=42&lines=root%40benslim-sec%3A~%23+.%2Finit_profile.sh+--role%3D%22Cybersecurity+Engineer%22;root%40benslim-sec%3A~%23+ansible-playbook+harden_linux.yml+--audit+ISO27001;root%40benslim-sec%3A~%23+status%3A+Open+to+6-Month+PFE+Internship+%5BCyber+%2F+SOC+%2F+Infra%5D" alt="Terminal Prompt" />
+</div>
+
+<!-- BADGES & COMPTEUR DE VISITES -->
 <p align="center">
   <a href="https://www.linkedin.com/in/imadeddinebenslim/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://github.com/mddin1" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=00F7FF" alt="GitHub" />
   </a>
+  <img src="https://komarev.com/ghpvc/?username=mddin1&label=PROFILE+VIEWS&color=00f7ff&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-### 🛡️ About Me
+### `~$ neofetch --profile`
 
-- 🎓 **5th-Year Cybersecurity Engineering Student** in Casablanca — focused on system hardening, network security, and DevSecOps automation.
-- 🔐 **Field & Lab Experience:** Automated Linux compliance auditing (ISO 27001), encrypted DNS deployment (DoH/DoT) with network visibility, and offensive/defensive security labs.
-- 📜 **Certifications:** Cisco Ethical Hacking & Cisco Network Certified.
-- 🚀 **Open to Opportunities:** Seeking a 6-month End-of-Studies Internship (**Stage PFE**) in Cybersecurity, SOC, or Cloud/Network Infrastructure.
-
----
-
-### ⚙️ Tech Stack & Security Toolkit
-
-**Cybersecurity & Networking**
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
-![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=flat-square&logo=cisco&logoColor=white)
-![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=flat-square&logo=openssl&logoColor=white)
-
-**DevSecOps, Cloud & Virtualization**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white)
-![Oracle Cloud](https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white)
-![VMware](https://img.shields.io/badge/VMware-607078?style=flat-square&logo=vmware&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Development & Data**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
----
-
-### 🚀 Featured Projects
-
-| Project | Overview | Stack |
-| :--- | :--- | :--- |
-| **Linux Security & Compliance Auditor** | Automated hardening and ISO 27001 compliance auditing system across Ubuntu and CentOS servers with PDF reporting. | `Ansible` `Python` `FastAPI` `React` `Docker` |
-| **SHA-256 Hash Collision Lab** | Experimental cryptanalysis on truncated SHA-256 hashes demonstrating the birthday paradox and integrity attacks. | `Python` `Cryptography` `LaTeX` |
-| **SOC-AI Copilot** | Security log and telemetry analysis workspace powered by machine learning pipelines. | `Python` `Scikit-learn` `Pandas` `Jupyter` |
-| **CasaMove** | Full-stack web and mobile urban mobility ecosystem with real-time routing simulation. | `Next.js` `React Native` `TypeScript` `Supabase` |
-
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=mddin1&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mddin1&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</div>
+```yaml
+      .--------.          imad@benslim-sec
+     / .------. \         ----------------
+    / /        \ \        OS: Ubuntu Desktop / Kali Linux Lab
+    | |        | |        Role: 5th-Year Cybersecurity Engineering Student
+   _| |________| |_       Focus: System Hardening, DevSecOps & Network Security
+ .' |_|        |_| '.     Certs: Cisco Ethical Hacking | Cisco Network
+ '._____ ____ _____.'     Core: Python, Ansible, Docker, FastAPI, Linux
+ |     .'____'.     |     Ops: Encrypted DNS (DoH/DoT), Cryptanalysis, SOC-AI
+ '.__.'.'    '.'.__.'     Location: Casablanca, Morocco
+ '.__  | LOCK |  __.'     Target: 6-Month PFE Internship (Cybersecurity / Infra)
+ |   '.'.____.'.'   |
+ '.____'.____.'____.'
